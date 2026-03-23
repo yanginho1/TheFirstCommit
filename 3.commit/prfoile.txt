@@ -1,2 +1,2 @@
 email : yanginho2003@gmail.com
-gitID : yanginho1
+gitID : yanginho2
